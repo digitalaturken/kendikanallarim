@@ -1,0 +1,2 @@
+# kendikanallarim
+karisik kanallar
